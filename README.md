@@ -4,7 +4,7 @@ Explorations on AI, nothing too techie.
 
 Colección de páginas HTML autocontenidas —guías, simuladores, mapas visuales y experimentos— publicadas con GitHub Pages. Cada archivo funciona por sí solo: se abre en el navegador o se embebe donde haga falta.
 
-**Índice:** 40 páginas · <a href="https://davidhurtadoai.github.io/Explorations/" target="_blank" rel="noopener noreferrer">ver el sitio</a>
+**Índice:** 43 páginas · <a href="https://davidhurtadoai.github.io/Explorations/" target="_blank" rel="noopener noreferrer">ver el sitio</a>
 
 ## Cómo usarlas
 
@@ -42,6 +42,16 @@ Marco de trabajo sobre cómo una organización piensa, mide y decide con IA.
 | <a href="https://davidhurtadoai.github.io/Explorations/Guia-Gobierno-de-la-Informacion.html" target="_blank" rel="noopener noreferrer">Gobierno de la Información en la Era de la IA</a> | Guía interactiva en 26 volúmenes y anexos sobre gobierno de la información, Microsoft Purview y Copilot, con el branding de DavidHurtado.ai |
 | <a href="https://davidhurtadoai.github.io/Explorations/aprende-ia-12-semanas.html" target="_blank" rel="noopener noreferrer">Aprende a trabajar con IA - 12 semanas</a> | Guía práctica para la audiencia de YouTube - 2 h 30 por semana, casos, tutor de IA, comprobaciones y ficha de progreso. Sin programar |
 | <a href="https://davidhurtadoai.github.io/Explorations/Gu%C3%ADa-convertirse-en-usuario-experto-de-IA.html" target="_blank" rel="noopener noreferrer">Convertirse en usuario experto de IA</a> | Plan de aprendizaje por semanas, con recursos, certificaciones y prompts prácticos |
+
+## Microsoft Ignite 2026
+
+Tres formas de consultar los anuncios de Ignite: 59 noticias y dos ideas adicionales, con explicaciones en castellano y enlaces oficiales. Corte: 18 de noviembre de 2026.
+
+| Guía | Cómo utilizarla |
+|---|---|
+| <a href="https://davidhurtadoai.github.io/Explorations/ignite-2026-guia-interactiva.html" target="_blank" rel="noopener noreferrer">Guía interactiva</a> | Lectura por temas, búsqueda y explicaciones completas, con 116 definiciones de productos y tecnologías. |
+| <a href="https://davidhurtadoai.github.io/Explorations/ignite-2026-guia-d3.html" target="_blank" rel="noopener noreferrer">Mapa mental animado con D3</a> | Exploración de temas, subtemas y noticias mediante nodos y ramas, con títulos completos y acceso al detalle de cada anuncio. |
+| <a href="https://davidhurtadoai.github.io/Explorations/ignite-2026-mapa-mental.html" target="_blank" rel="noopener noreferrer">Mapa mental en Markdown</a> | Esquema jerárquico numerado para leer y reutilizar. <a href="https://github.com/DavidHurtadoAI/Explorations/blob/main/ignite-2026-mapa-mental.md" target="_blank" rel="noopener noreferrer">Ver la fuente Markdown</a>. |
 
 ## Guías de producto: Copilot y Microsoft
 
