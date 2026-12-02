@@ -1,3 +1,8 @@
+---
+type: Reference
+calendar: false
+date: 2026-12-02
+---
 # Panel de pendientes · Especificación funcional
 
 Edición pública basada en la versión del 21 de noviembre de 2026. Describe una aplicación personal que reúne correo, conversaciones y agenda. Los nombres de las fuentes se refieren a funciones y se pueden asignar a los servicios que utilice cada persona.
