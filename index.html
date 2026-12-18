@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7fa">
+<title>Explorations · Museo interactivo de David Hurtado</title>
+<meta name="description" content="Explora las aplicaciones, guías, simuladores y experimentos con inteligencia artificial de David Hurtado. Una galería 3D organizada por fecha, tema y formato.">
+<link rel="icon" href="catalogo/simbolo.svg"><link rel="preload" href="catalogo/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="catalogo/museo.css">
+<script defer src="catalogo/museo.js"></script>
+</head>
+<body>
+<header>
+<a class="signature" href="./" title="Explorations · Inicio"><img src="catalogo/simbolo.svg" width="38" height="38" alt=""><span>Explorations<small>David Hurtado</small></span></a>
+<div class="seg" id="modes" role="group" aria-label="Tipo de vista"><button data-mode="museo" data-ico="cube" aria-pressed="true">Museo 3D</button><button data-mode="catalogo" data-ico="grid" aria-pressed="false">Catálogo</button></div>
+<div class="headtools">
+<label class="search"><i data-ico="search"></i><input id="query" type="search" autocomplete="off" placeholder="Buscar…" aria-label="Buscar en la colección"><kbd>/</kbd></label>
+<button id="saved" class="icon" title="Mis guardadas" aria-label="Mis guardadas" data-ico="heart"></button>
+<a href="https://github.com/DavidHurtadoAI/Explorations" class="icon github" data-ico="github" target="_blank" rel="noopener" title="Repositorio de GitHub" aria-label="Repositorio de GitHub"></a>
+</div></header>
+<main id="main">
+<nav aria-label="Organización del espacio" id="organize">
+<div id="sections"><button data-kind="fecha" aria-pressed="true">Novedades</button><button data-kind="tema">Por temática</button><button data-kind="formato">Por formato</button><button data-kind="seleccion" data-ico="star">Selección</button></div>
+<div class="others"><button id="random" data-ico="dice" aria-label="Elegir al azar" title="Elegir al azar"><span>Al azar</span></button><button id="filters" data-ico="filter" aria-label="Filtros y orden" title="Filtros y orden"><span>Filtros</span><b hidden></b></button></div>
+</nav>
+<div id="trail" hidden></div>
+<div id="gallery" hidden>
+<div id="view"><div class="floor"></div><div id="room"></div>
+<button class="arrow" id="left" data-ico="prev" aria-label="Anterior"></button>
+<button class="arrow" id="right" data-ico="next" aria-label="Siguiente"></button></div>
+<div id="caption" aria-live="polite" aria-atomic="true"></div>
+<div id="rail"><span id="position"></span><div id="ticks" aria-label="Recorrido de la colección"></div><span id="year"></span><select id="jump" aria-label="Saltar a un mes" title="Saltar a un mes"></select></div>
+</div>
+<section id="shelf" hidden aria-label="Catálogo"></section>
+<div id="empty" hidden><h2></h2><p></p><button class="primary" data-reset>Ver toda la colección</button></div>
+<div id="status" role="status">Abriendo la colección…</div>
+<noscript><a href="https://github.com/DavidHurtadoAI/Explorations#readme">Consultar el índice sin JavaScript</a></noscript>
+</main>
+<dialog id="settings" aria-labelledby="filtertitle">
+<div class="hrow"><h2 id="filtertitle">Filtros y orden</h2><button class="icon" data-close data-ico="close" aria-label="Cerrar"></button></div>
+<form id="filterForm">
+<label>Orden de las obras<select id="order" name="orden">
+<option value="alta">Últimas incorporaciones</option><option value="revision">Últimas actualizaciones</option><option value="antigua">Primeras incorporaciones</option><option value="az">Título de la A a la Z</option></select></label>
+<label>Temática<select id="topic" name="tema"><option value="">Todas las temáticas</option></select></label>
+<label>Formato<select id="type" name="formato"><option value="">Todos los formatos</option></select></label>
+<label>Fecha de incorporación<select id="period" name="periodo"><option value="">Todas las fechas</option><option value="nuevo">Últimos 30 días</option></select></label>
+<div class="tip">La fecha de alta corresponde a la primera publicación del archivo en GitHub. Las revisiones posteriores se indican aparte. La etiqueta «Nueva» dura 30 días.</div>
+<div class="hrow"><button id="clean" type="button">Restablecer</button><button type="submit" class="primary" id="apply">Aplicar</button></div>
+</form></dialog>
+<dialog id="preview" aria-labelledby="previewTitle"><div class="ptop">
+<button class="icon" data-close data-ico="close" aria-label="Cerrar vista previa"></button><strong id="previewTitle"></strong>
+<button data-ico="prev" id="pLeft" class="icon" aria-label="Vista anterior"></button><button data-ico="next" id="pRight" class="icon" aria-label="Vista siguiente"></button><a id="openSite" class="primary" target="_blank" rel="noopener" data-ico="out">Abrir</a>
+</div><div id="screen"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
