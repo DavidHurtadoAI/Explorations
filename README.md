@@ -6,7 +6,7 @@
 
 **[Entrar en el museo 3D ↗](https://davidhurtadoai.github.io/Explorations/)**　 · 　[Buscar en el catálogo](https://davidhurtadoai.github.io/Explorations/#vista=catalogo)　 · 　[Explorar por temática](https://davidhurtadoai.github.io/Explorations/#por=tema)　 · 　[Por formato](https://davidhurtadoai.github.io/Explorations/#por=formato)
 
-**47 obras** de David Hurtado · 8 temáticas · 8 formatos. Las miniaturas abren las páginas interactivas.
+**48 obras** de David Hurtado · 8 temáticas · 8 formatos. Las miniaturas abren las páginas interactivas.
 
 [Motor](#motor) · [Inteligencia artificial](#inteligencia-artificial) · [Microsoft](#microsoft) · [Ciencia y técnica](#ciencia-y-t%C3%A9cnica) · [Diseño y narrativa](#dise%C3%B1o-y-narrativa) · [Trabajo y datos](#trabajo-y-datos) · [Viajes y rutas](#viajes-y-rutas) · [Juegos](#juegos)
 
@@ -15,16 +15,16 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://davidhurtadoai.github.io/Explorations/ia-agentica-2026.html"><img src="./catalogo/p48.webp" width="320" alt="IA agéntica en 2026"><br><strong>IA agéntica en 2026</strong></a><br>
+<sub>18 dic 2026 · Animación</sub><br>Hice este vídeo a partir de una nota de voz que grabé mientras iba en moto, con el intercomunicador del casco (el pinganillo). Por eso se oye mal.
+</td>
+<td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/Triumph-Trident-660-Triple-Tribute.html"><img src="./catalogo/p46.webp" width="320" alt="Triumph Trident 660 Triple Tribute"><br><strong>Triumph Trident 660 Triple Tribute</strong></a><br>
 <sub>18 dic 2026 · 3D</sub><br>Separa las piezas de la moto y observa por dentro cómo se mueven los tres pistones.
 </td>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/Husqvarna-Svartpilen-401.html"><img src="./catalogo/p27.webp" width="320" alt="Husqvarna Svartpilen 401"><br><strong>Husqvarna Svartpilen 401</strong></a><br>
 <sub>18 dic 2026 · 3D</sub><br>Explora 80 componentes y recorre el ciclo de cuatro tiempos grado a grado.
-</td>
-<td width="33%" valign="top">
-<a href="https://davidhurtadoai.github.io/Explorations/panel-de-pendientes-especificacion.html"><img src="./catalogo/p36.webp" width="320" alt="Panel de pendientes"><br><strong>Panel de pendientes</strong></a><br>
-<sub>2 dic 2026 · Herramienta · <a href="./panel-de-pendientes-especificacion.md">Markdown</a></sub><br>Descarga o copia la especificación para pedirle a una IA que organice tus tareas.
 </td>
 </tr>
 </table>
@@ -40,14 +40,14 @@ Elige una temática para saltar a su sección. Cada cifra abre el catálogo con 
 | Temática | [3D](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=3D) | [Guía](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Gu%C3%ADa) | [Mapa](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Mapa) | [Simulador](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Simulador) | [Panel](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Panel) | [Animación](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Animaci%C3%B3n) | [Juego](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Juego) | [Herramienta](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Herramienta) | Total |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | --: |
 | [Motor](#motor) | [3](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=motor&formato=3D) | · | · | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=motor&formato=Simulador) | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=motor&formato=Panel) | · | · | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=motor&formato=Herramienta) | **[8](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=motor)** |
-| [Inteligencia artificial](#inteligencia-artificial) | · | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ia&formato=Gu%C3%ADa) | · | · | · | · | · | [3](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ia&formato=Herramienta) | **[9](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ia)** |
+| [Inteligencia artificial](#inteligencia-artificial) | · | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ia&formato=Gu%C3%ADa) | · | · | · | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ia&formato=Animaci%C3%B3n) | · | [3](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ia&formato=Herramienta) | **[10](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ia)** |
 | [Microsoft](#microsoft) | · | [3](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ms&formato=Gu%C3%ADa) | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ms&formato=Mapa) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ms&formato=Simulador) | · | · | · | · | **[6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ms)** |
 | [Ciencia y técnica](#ciencia-y-t%C3%A9cnica) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ciencia&formato=3D) | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ciencia&formato=Gu%C3%ADa) | · | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ciencia&formato=Simulador) | · | · | · | · | **[5](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ciencia)** |
 | [Diseño y narrativa](#dise%C3%B1o-y-narrativa) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=visual&formato=3D) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=visual&formato=Gu%C3%ADa) | [3](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=visual&formato=Mapa) | · | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=visual&formato=Panel) | [3](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=visual&formato=Animaci%C3%B3n) | · | · | **[9](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=visual)** |
 | [Trabajo y datos](#trabajo-y-datos) | · | · | · | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=trabajo&formato=Simulador) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=trabajo&formato=Panel) | · | · | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=trabajo&formato=Herramienta) | **[4](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=trabajo)** |
 | [Viajes y rutas](#viajes-y-rutas) | · | · | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=viajes&formato=Mapa) | · | · | · | · | · | **[2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=viajes)** |
 | [Juegos](#juegos) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=juegos&formato=3D) | · | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=juegos&formato=Mapa) | · | · | · | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=juegos&formato=Juego) | · | **[4](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=juegos)** |
-| **Total** | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=3D) | [12](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Gu%C3%ADa) | [8](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Mapa) | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Simulador) | [4](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Panel) | [3](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Animaci%C3%B3n) | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Juego) | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Herramienta) | **47** |
+| **Total** | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=3D) | [12](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Gu%C3%ADa) | [8](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Mapa) | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Simulador) | [4](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Panel) | [4](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Animaci%C3%B3n) | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Juego) | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Herramienta) | **48** |
 
 ## Selección
 
@@ -137,6 +137,10 @@ Elige una temática para saltar a su sección. Cada cifra abre el catálogo con 
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://davidhurtadoai.github.io/Explorations/ia-agentica-2026.html"><img src="./catalogo/p48.webp" width="320" alt="IA agéntica en 2026"><br><strong>IA agéntica en 2026</strong></a><br>
+<sub>18 dic 2026 · Animación</sub><br>Hice este vídeo a partir de una nota de voz que grabé mientras iba en moto, con el intercomunicador del casco (el pinganillo). Por eso se oye mal.
+</td>
+<td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/aprende-ia-12-semanas.html"><img src="./catalogo/p02.webp" width="320" alt="Aprende a trabajar con IA"><br><strong>Aprende a trabajar con IA</strong></a><br>
 <sub>16 oct 2026 · Guía</sub><br>Un recorrido de doce semanas con ejercicios, tutor de IA y seguimiento del progreso.
 </td>
@@ -144,12 +148,12 @@ Elige una temática para saltar a su sección. Cada cifra abre el catálogo con 
 <a href="https://davidhurtadoai.github.io/Explorations/Guia-Gobierno-de-la-Informacion.html"><img src="./catalogo/p24.webp" width="320" alt="Gobierno de la información en la era de la IA"><br><strong>Gobierno de la información en la era de la IA</strong></a><br>
 <sub>16 sep 2026 · Guía</sub><br>Consulta 26 volúmenes sobre gobierno de datos, Microsoft Purview y gestión de la información.
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/Gu%C3%ADa-convertirse-en-usuario-experto-de-IA.html"><img src="./catalogo/p26.webp" width="320" alt="Cómo convertirse en usuario experto de IA"><br><strong>Cómo convertirse en usuario experto de IA</strong></a><br>
 <sub>10 sep 2026 · Guía</sub><br>Practica con un plan semanal, ejemplos de prompts y recursos para profundizar.
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/equipo-deteccion-frontera.html"><img src="./catalogo/p17.webp" width="320" alt="El equipo de detección de frontera"><br><strong>El equipo de detección de frontera</strong></a><br>
 <sub>18 may 2026 · Guía</sub><br>Cómo organizar un equipo que identifique qué puede hacer hoy la IA y qué está a punto de cambiar.
@@ -158,12 +162,12 @@ Elige una temática para saltar a su sección. Cada cifra abre el catálogo con 
 <a href="https://davidhurtadoai.github.io/Explorations/ejercicio_modulo1.html"><img src="./catalogo/p16.webp" width="320" alt="IA como palanca estratégica"><br><strong>IA como palanca estratégica</strong></a><br>
 <sub>29 abr 2026 · Herramienta</sub><br>Explora los ocho entregables del módulo 1 y las relaciones entre ellos.
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/diagnostico-inteligencia-organizacional.html"><img src="./catalogo/p15.webp" width="320" alt="Diagnóstico de inteligencia organizacional"><br><strong>Diagnóstico de inteligencia organizacional</strong></a><br>
 <sub>9 abr 2026 · Herramienta</sub><br>Responde al cuestionario y descubre por dónde empezar en cada una de las cinco dimensiones.
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/metricas-inteligencia-organizacional.html"><img src="./catalogo/p31.webp" width="320" alt="Métricas de inteligencia organizacional"><br><strong>Métricas de inteligencia organizacional</strong></a><br>
 <sub>9 abr 2026 · Guía</sub><br>Elige qué medir para saber si una organización mejora su forma de pensar, decidir y actuar.
@@ -172,10 +176,14 @@ Elige una temática para saltar a su sección. Cada cifra abre el catálogo con 
 <a href="https://davidhurtadoai.github.io/Explorations/framework_mapeo_ia_produccion.html"><img src="./catalogo/p22.webp" width="320" alt="Mapa de IA en la cadena de producción"><br><strong>Mapa de IA en la cadena de producción</strong></a><br>
 <sub>5 abr 2026 · Herramienta</sub><br>Identifica qué forma de inteligencia artificial encaja en cada fase del trabajo.
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/saas-vs-agentic.html"><img src="./catalogo/p39.webp" width="320" alt="Del SaaS a la era agéntica"><br><strong>Del SaaS a la era agéntica</strong></a><br>
 <sub>2 abr 2026 · Rev. 3 abr 2026 · Guía</sub><br>Compara, capa a capa, cómo cambia una aplicación cuando intervienen agentes de IA.
 </td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

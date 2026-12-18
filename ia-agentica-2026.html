@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IA agéntica en 2026 · David Hurtado</title>
+<meta name="description" content="Hice este vídeo a partir de una nota de voz que grabé mientras iba en moto, con el intercomunicador del casco (el pinganillo). Por eso se oye mal.">
+<meta property="og:image" content="https://davidhurtadoai.github.io/Explorations/catalogo/p48.webp">
+<link rel="icon" href="catalogo/simbolo.svg">
+<style>
+@font-face{font-family:Inter;src:url('catalogo/inter.woff2') format('woff2');font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+:root{--ink:#131a25;--muted:#505e72;--blue:#2451ba;--line:#dce1e9;--paper:#f7f8fb}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 Inter,system-ui,sans-serif;letter-spacing:-.018em}
+a{color:inherit;text-decoration:none}
+button{color:inherit;font:inherit;letter-spacing:inherit;cursor:pointer}
+a:hover,button:hover{color:var(--blue)}
+:focus-visible{outline:3px solid #4076ed;outline-offset:3px}
+header{background:white;border-bottom:1px solid var(--line)}
+nav,main{width:min(92%,1540px);margin:auto}
+nav,nav a,.download,.meta,footer{display:flex;align-items:center}
+nav{height:74px;justify-content:space-between}
+nav a,.download{gap:9px;font-size:14px;font-weight:560}
+.brand{font-size:22px;font-weight:735;line-height:1.05;letter-spacing:-.055em}
+.brand small{display:block;color:var(--muted);font-size:9px;font-weight:560;letter-spacing:.16em;text-transform:uppercase;margin-top:5px}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+main{padding:clamp(28px,5vh,80px) 0 36px}
+.meta{gap:12px;color:var(--muted);font-size:13px;font-weight:535;font-variant-numeric:tabular-nums}
+.meta b{font-size:11px;letter-spacing:.11em;text-transform:uppercase;font-weight:700;color:var(--blue);background:#e7edff;border-radius:6px;padding:4px 8px}
+.meta i{width:3px;height:3px;border-radius:50%;background:#8792a4}
+h1{font-size:clamp(32px,3.8vw,64px);line-height:1.08;letter-spacing:-.058em;margin:12px 0 26px;font-weight:690}
+section{display:grid;grid-template-columns:minmax(0,1fr) clamp(270px,24vw,390px);gap:clamp(24px,3.4vw,70px);align-items:start}
+video{width:100%;display:block;aspect-ratio:16/9;border-radius:16px;background:#eeeddf;box-shadow:0 12px 42px -18px #19294742,0 0 0 1px #172b5114}
+video:fullscreen{border-radius:0;background:#000;object-fit:contain}
+p{margin:0;font-size:clamp(15px,1.15vw,19px);line-height:1.58;color:#39465b;text-wrap:pretty}
+h2{font-size:12px;letter-spacing:.11em;text-transform:uppercase;font-weight:650;color:var(--muted);margin:clamp(20px,3vh,40px) 0 10px}
+#chapters{display:grid;gap:4px;margin:0 -10px}
+button{border:none;background:transparent;display:flex;align-items:center;gap:14px;padding:12px 10px;border-radius:9px;font-size:clamp(14px,1vw,17px);font-weight:540;text-align:left}
+button time{font:500 13px ui-monospace,Consolas,monospace;color:#596885;letter-spacing:0}
+button:hover{background:#edf0f6}
+button[aria-current]{background:#e5edfe;color:#1c459f;font-weight:655}
+button[aria-current] time{color:inherit}
+footer{margin-top:22px;gap:16px;justify-content:space-between;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.download{font-size:13px;color:var(--blue)}
+#warning{margin-top:14px}#warning a{text-decoration:underline}
+@media(min-width:1700px){nav,main{width:min(86%,1560px)}}
+@media(max-width:980px){
+  nav,main{width:min(92%,840px)}nav{height:64px}section{grid-template-columns:1fr;gap:24px}
+  h1{margin-bottom:20px}.brand{font-size:19px}.brand img{width:30px}
+  main{padding-block:26px}aside{display:contents}p{grid-row:2}
+  .chapters{grid-row:3}h2{margin-top:0}#chapters{margin-inline:0}button{font-size:15px}
+  footer{margin-top:11px;gap:6px 12px;font-size:12px}.download{font-size:12px}video{border-radius:11px}
+}
+@media(max-width:480px){nav,main{width:91%}.meta{font-size:12px;gap:9px}nav a{font-size:12px;gap:6px}footer{display:grid}footer span{display:none}main{padding-top:20px}section{gap:20px}h1{font-size:clamp(27px,7.8vw,36px)}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Explorations">
+<a href="./" target="_top" class="brand"><img alt="" width="34" height="34" src="catalogo/simbolo.svg"><span>Explorations<small>David Hurtado</small></span></a>
+<a href="./#obra=p48" target="_top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>Volver al museo</a>
+</nav></header>
+<main>
+<div class="meta"><b>Vídeo</b><time datetime="2026-12-18">18 dic 2026</time><i></i><time datetime="PT3M30S">3 min 30 s</time></div>
+<h1>IA agéntica en 2026</h1>
+<section aria-label="Reproductor y capítulos">
+<div>
+<video id="film" controls playsinline preload="metadata" poster="catalogo/p48.webp" src="catalogo/ia-agentica-2026.mp4" width="1920" aria-label="IA agéntica en 2026, con subtítulos integrados en español" aria-describedby="description">
+<a href="catalogo/ia-agentica-2026.mp4">Abrir el vídeo en MP4</a>
+</video>
+<p id="warning" hidden>No se ha podido reproducir el vídeo. <a href="https://github.com/DavidHurtadoAI/Explorations/releases/download/ia-agentica-2026/ia-agentica-2026-original.mp4">Descargar el original</a></p>
+<footer><span>1080p · Subtítulos integrados en español</span>
+<a class="download" href="https://github.com/DavidHurtadoAI/Explorations/releases/download/ia-agentica-2026/ia-agentica-2026-original.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Descargar el original · 177 MB</a></footer>
+</div>
+<aside>
+<p id="description">Hice este vídeo a partir de una nota de voz que grabé mientras iba en moto, con el intercomunicador del casco (el pinganillo). Por eso se oye mal.</p>
+<div class="chapters"><h2>Capítulos</h2>
+<div id="chapters">
+<button data-start="0" aria-current="true"><time datetime="PT0S">00:00</time>El salto de la IA generativa</button>
+<button data-start="31.2"><time datetime="PT31S">00:31</time>Razonar y planificar</button>
+<button data-start="80.7"><time datetime="PT1M20S">01:20</time>Ejecutar en bucle</button>
+<button data-start="145.3"><time datetime="PT2M25S">02:25</time>Revisar el propio trabajo</button>
+<button data-start="190.4"><time datetime="PT3M10S">03:10</time>Delegar procesos enteros</button>
+</div></div>
+</aside>
+</section>
+</main>
+<script>
+const film=document.getElementById('film');
+const chapters=[...document.querySelectorAll('#chapters button')];
+const warning=document.getElementById('warning');
+function current(){
+ const active=chapters.filter(b=>film.currentTime>=Number(b.dataset.start)).pop();
+ for(const button of chapters){
+  if(button===active)button.setAttribute('aria-current','true');
+  else button.removeAttribute('aria-current');
+ }
+}
+for(const button of chapters)button.addEventListener('click',()=>{
+ film.currentTime=Number(button.dataset.start);
+ if(film.getBoundingClientRect().top<0)film.scrollIntoView({block:'center'});
+ film.play().catch(()=>{if(film.error)warning.hidden=false});
+});
+film.addEventListener('timeupdate',current);
+film.addEventListener('seeked',current);
+film.addEventListener('error',()=>warning.hidden=false);
+if(film.error)warning.hidden=false;
+</script>
+</body>
+</html>
