@@ -1,0 +1,683 @@
+{
+  "temas": {
+    "motor": "Motor",
+    "ia": "Inteligencia artificial",
+    "ms": "Microsoft",
+    "ciencia": "Ciencia y técnica",
+    "visual": "Diseño y narrativa",
+    "trabajo": "Trabajo y datos",
+    "viajes": "Viajes y rutas",
+    "juegos": "Juegos"
+  },
+  "formatos": [
+    "3D",
+    "Guía",
+    "Mapa",
+    "Simulador",
+    "Panel",
+    "Animación",
+    "Juego",
+    "Herramienta"
+  ],
+  "seleccion": [
+    "p07",
+    "p46",
+    "p02",
+    "p32",
+    "p20",
+    "p34"
+  ],
+  "obras": [
+    {
+      "id": "p46",
+      "archivo": "Triumph-Trident-660-Triple-Tribute.html",
+      "titulo": "Triumph Trident 660 Triple Tribute",
+      "descripcion": "Separa las piezas de la moto y observa por dentro cómo se mueven los tres pistones.",
+      "tema": "motor",
+      "formato": "3D",
+      "alta": "2026-12-18",
+      "revision": "2026-12-18",
+      "claves": "motos mecánica despiece three.js motor tricilíndrico",
+      "pulsar": "#dots",
+      "espera": 2400
+    },
+    {
+      "id": "p27",
+      "archivo": "Husqvarna-Svartpilen-401.html",
+      "titulo": "Husqvarna Svartpilen 401",
+      "descripcion": "Explora 80 componentes y recorre el ciclo de cuatro tiempos grado a grado.",
+      "tema": "motor",
+      "formato": "3D",
+      "alta": "2026-12-18",
+      "revision": "2026-12-18",
+      "claves": "motos mecánica despiece motor three.js monocilíndrico manual",
+      "pulsar": "#dots",
+      "espera": 2500
+    },
+    {
+      "id": "p36",
+      "archivo": "panel-de-pendientes-especificacion.html",
+      "titulo": "Panel de pendientes",
+      "descripcion": "Descarga o copia la especificación para pedirle a una IA que organice tus tareas.",
+      "tema": "trabajo",
+      "formato": "Herramienta",
+      "alta": "2026-12-02",
+      "revision": "2026-12-02",
+      "claves": "markdown productividad prompt agenda",
+      "fuente": "panel-de-pendientes-especificacion.md"
+    },
+    {
+      "id": "p29",
+      "archivo": "ignite-2026-guia-interactiva.html",
+      "titulo": "Microsoft Ignite 2026 · La guía",
+      "descripcion": "Recorre los 59 anuncios de Ignite por temas y consulta el glosario de 116 conceptos.",
+      "tema": "ms",
+      "formato": "Guía",
+      "alta": "2026-11-18",
+      "revision": "2026-11-18",
+      "claves": "formación noticias azure copilot ia"
+    },
+    {
+      "id": "p28",
+      "archivo": "ignite-2026-guia-d3.html",
+      "titulo": "Microsoft Ignite 2026 · Mapa interactivo",
+      "descripcion": "Navega por ocho áreas y abre cada anuncio desde el mapa de nodos.",
+      "tema": "ms",
+      "formato": "Mapa",
+      "alta": "2026-11-18",
+      "revision": "2026-11-18",
+      "claves": "d3 visualización azure copilot ia noticias"
+    },
+    {
+      "id": "p30",
+      "archivo": "ignite-2026-mapa-mental.md",
+      "titulo": "Microsoft Ignite 2026 · Esquema",
+      "descripcion": "Consulta las novedades por bloques y reutiliza el mapa mental en Markdown.",
+      "tema": "ms",
+      "formato": "Mapa",
+      "alta": "2026-11-18",
+      "revision": "2026-11-18",
+      "claves": "formación azure copilot ia noticias"
+    },
+    {
+      "id": "p13",
+      "archivo": "David-Hurtado-YouTube.html",
+      "titulo": "Cómo ha cambiado nuestro canal",
+      "descripcion": "Una película de dos minutos sobre el cambio editorial del canal de YouTube entre julio y octubre de 2026.",
+      "tema": "visual",
+      "formato": "Animación",
+      "alta": "2026-11-11",
+      "revision": "2026-11-11",
+      "claves": "vídeo comunicación david hurtado"
+    },
+    {
+      "id": "p02",
+      "archivo": "aprende-ia-12-semanas.html",
+      "titulo": "Aprende a trabajar con IA",
+      "descripcion": "Un recorrido de doce semanas con ejercicios, tutor de IA y seguimiento del progreso.",
+      "tema": "ia",
+      "formato": "Guía",
+      "alta": "2026-10-16",
+      "revision": "2026-10-16",
+      "claves": "inteligencia artificial curso formación youtube prompts"
+    },
+    {
+      "id": "p25",
+      "archivo": "guia-montaje-s200.html",
+      "titulo": "Montaje del SINAMICS S200",
+      "descripcion": "Identifica los componentes del bastidor, las fases del montaje y las conexiones.",
+      "tema": "ciencia",
+      "formato": "Guía",
+      "alta": "2026-10-07",
+      "revision": "2026-10-07",
+      "claves": "sonepar siemens automatización ingeniería"
+    },
+    {
+      "id": "p45",
+      "archivo": "Triumph-Tiger-850-vs-Trident-660.html",
+      "titulo": "Triumph Tiger 850 Sport vs. Trident 660",
+      "descripcion": "Compara el par, la potencia y la respuesta de las dos motos en cada marcha.",
+      "tema": "motor",
+      "formato": "Simulador",
+      "alta": "2026-09-26",
+      "revision": "2026-09-26",
+      "claves": "motos motor gráfica triple tribute comparador"
+    },
+    {
+      "id": "p08",
+      "archivo": "comparador-motos-16-9.html",
+      "titulo": "Antes de comprarme una moto",
+      "descripcion": "Compara modelos, calcula cuánto cuesta cambiar de moto y simula la financiación.",
+      "tema": "motor",
+      "formato": "Herramienta",
+      "alta": "2026-09-26",
+      "revision": "2026-09-26",
+      "claves": "motos comparador gastos cuotas"
+    },
+    {
+      "id": "p19",
+      "archivo": "evolucion-web-pixel-45.html",
+      "titulo": "Mi web en píxeles",
+      "descripcion": "Dos años de evolución de davidhurtado.ai en una película de 45 segundos con estética de videojuego.",
+      "tema": "visual",
+      "formato": "Animación",
+      "alta": "2026-09-26",
+      "revision": "2026-09-26",
+      "claves": "pixel art web vídeo música",
+      "tecla": "Space",
+      "espera": 4400
+    },
+    {
+      "id": "p20",
+      "archivo": "evolucion-web-vermeer.html",
+      "titulo": "El cuaderno de Vermeer",
+      "descripcion": "La evolución de davidhurtado.ai entre 2024 y 2026, dibujada con tinta y acuarela.",
+      "tema": "visual",
+      "formato": "Animación",
+      "alta": "2026-09-26",
+      "revision": "2026-09-26",
+      "claves": "web vídeo música",
+      "tecla": "Space",
+      "espera": 3900
+    },
+    {
+      "id": "p12",
+      "archivo": "dashboard_riesgo_regulatorio.html",
+      "titulo": "Mapa de riesgo regulatorio",
+      "descripcion": "Explora un cuadro de mando con indicadores y gráficos de riesgo regulatorio.",
+      "tema": "trabajo",
+      "formato": "Panel",
+      "alta": "2026-09-25",
+      "revision": "2026-09-25",
+      "claves": "dashboard datos empresa cumplimiento"
+    },
+    {
+      "id": "p24",
+      "archivo": "Guia-Gobierno-de-la-Informacion.html",
+      "titulo": "Gobierno de la información en la era de la IA",
+      "descripcion": "Consulta 26 volúmenes sobre gobierno de datos, Microsoft Purview y gestión de la información.",
+      "tema": "ia",
+      "formato": "Guía",
+      "alta": "2026-09-16",
+      "revision": "2026-09-16",
+      "claves": "empresa seguridad formación inteligencia artificial"
+    },
+    {
+      "id": "p11",
+      "archivo": "dashboard_madring_2026.html",
+      "titulo": "MADRING 2026 · Clasificación",
+      "descripcion": "Sigue a los cinco primeros pilotos vuelta a vuelta con datos de velocidad, frenada y aceleración.",
+      "tema": "motor",
+      "formato": "Panel",
+      "alta": "2026-09-16",
+      "revision": "2026-09-16",
+      "claves": "f1 fórmula 1 madrid telemetría carreras coches"
+    },
+    {
+      "id": "p32",
+      "archivo": "monumental_santander_2026.html",
+      "titulo": "MADRING · La Monumental",
+      "descripcion": "Cambia el peralte de la curva 12 y observa la trazada desde distintos ángulos.",
+      "tema": "motor",
+      "formato": "3D",
+      "alta": "2026-09-16",
+      "revision": "2026-09-16",
+      "claves": "f1 fórmula 1 madrid santander coches simulador"
+    },
+    {
+      "id": "p21",
+      "archivo": "Formula1-Spa2026.html",
+      "titulo": "Spa 2026 · Telemetría de F1",
+      "descripcion": "Analiza la vuelta de Antonelli con el mapa del circuito, la velocidad, el freno y el DRS.",
+      "tema": "motor",
+      "formato": "Panel",
+      "alta": "2026-09-10",
+      "revision": "2026-09-10",
+      "claves": "fórmula 1 coches carreras datos"
+    },
+    {
+      "id": "p26",
+      "archivo": "Guía-convertirse-en-usuario-experto-de-IA.html",
+      "titulo": "Cómo convertirse en usuario experto de IA",
+      "descripcion": "Practica con un plan semanal, ejemplos de prompts y recursos para profundizar.",
+      "tema": "ia",
+      "formato": "Guía",
+      "alta": "2026-09-10",
+      "revision": "2026-09-10",
+      "claves": "curso formación inteligencia artificial"
+    },
+    {
+      "id": "p37",
+      "archivo": "rdr2-ruta-de-caza-pieles-perfectas.html",
+      "titulo": "Red Dead Redemption 2 · Ruta de caza",
+      "descripcion": "Localiza las 21 pieles perfectas para conseguir el zurrón Leyenda del Este.",
+      "tema": "juegos",
+      "formato": "Mapa",
+      "alta": "2026-09-05",
+      "revision": "2026-09-05",
+      "claves": "rdr2 videojuego rutas"
+    },
+    {
+      "id": "p33",
+      "archivo": "Motos-guia-acelerador.html",
+      "titulo": "Qué pasa cuando das gas",
+      "descripcion": "Sigue la señal desde el puño del acelerador hasta la rueda de la moto.",
+      "tema": "motor",
+      "formato": "Simulador",
+      "alta": "2026-07-29",
+      "revision": "2026-09-19",
+      "claves": "motos motor mecánica aceleración"
+    },
+    {
+      "id": "p14",
+      "archivo": "DavidHurtado-Brand-System.html",
+      "titulo": "La identidad visual de DavidHurtado.ai",
+      "descripcion": "Consulta el símbolo, los colores y las tipografías del manual de marca, versión 1.2.",
+      "tema": "visual",
+      "formato": "Guía",
+      "alta": "2026-07-21",
+      "revision": "2026-08-19",
+      "claves": "branding diseño",
+      "ancho": 1440
+    },
+    {
+      "id": "p23",
+      "archivo": "Guia-Copilot-Cowork.html",
+      "titulo": "La gran guía de Copilot Cowork",
+      "descripcion": "Recorre la formación de SAVE THE DAY sobre Copilot Cowork con ejemplos y casos de uso.",
+      "tema": "ms",
+      "formato": "Guía",
+      "alta": "2026-07-20",
+      "revision": "2026-07-20",
+      "claves": "ia microsoft formación agentes julio 2026"
+    },
+    {
+      "id": "p07",
+      "archivo": "ciudad-publicaciones-2026.html",
+      "titulo": "La ciudad de las publicaciones",
+      "descripcion": "Pasea por una ciudad en la que los edificios representan las publicaciones de 2026.",
+      "tema": "visual",
+      "formato": "3D",
+      "alta": "2026-07-11",
+      "revision": "2026-07-11",
+      "claves": "artículos web david hurtado visualización"
+    },
+    {
+      "id": "p09",
+      "archivo": "Copilot-Cowork.html",
+      "titulo": "Copilot Cowork · Pago por uso",
+      "descripcion": "Estima el consumo de créditos con ejemplos del modelo de cobro de Microsoft.",
+      "tema": "ms",
+      "formato": "Simulador",
+      "alta": "2026-06-26",
+      "revision": "2026-06-28",
+      "claves": "ia simulación costes precios"
+    },
+    {
+      "id": "p40",
+      "archivo": "simulador-hipoteca.html",
+      "titulo": "Hipoteca para una segunda vivienda",
+      "descripcion": "Compara cuotas, intereses y escenarios de financiación con supuestos de 2026.",
+      "tema": "trabajo",
+      "formato": "Simulador",
+      "alta": "2026-06-18",
+      "revision": "2026-06-18",
+      "claves": "finanzas calculadora vivienda"
+    },
+    {
+      "id": "p47",
+      "archivo": "web-2026.html",
+      "titulo": "La mesa editorial de 2026",
+      "descripcion": "Filtra las publicaciones de David Hurtado por mes, territorio, tipo o ruta de lectura.",
+      "tema": "visual",
+      "formato": "Panel",
+      "alta": "2026-06-13",
+      "revision": "2026-06-13",
+      "claves": "artículos web buscador"
+    },
+    {
+      "id": "p42",
+      "archivo": "todos-vosotros-zombis-mapa-visual-Fable-5.html",
+      "titulo": "Todos vosotros, zombis · Fable 5",
+      "descripcion": "Explora el mapa cronológico que trazó Fable 5 a partir del relato de Heinlein.",
+      "tema": "visual",
+      "formato": "Mapa",
+      "alta": "2026-06-13",
+      "revision": "2026-06-13",
+      "claves": "ia literatura ciencia ficción personajes comparación"
+    },
+    {
+      "id": "p43",
+      "archivo": "todos-vosotros-zombis-mapa-visual-GPT-5.5.html",
+      "titulo": "Todos vosotros, zombis · GPT-5.5",
+      "descripcion": "Sigue la cronología de Heinlein y las relaciones entre personajes según GPT-5.5.",
+      "tema": "visual",
+      "formato": "Mapa",
+      "alta": "2026-06-13",
+      "revision": "2026-06-13",
+      "claves": "ia literatura ciencia ficción comparación"
+    },
+    {
+      "id": "p44",
+      "archivo": "todos-vosotros-zombis-mapa-visual-Opus-4.8.html",
+      "titulo": "Todos vosotros, zombis · Opus 4.8",
+      "descripcion": "Contrasta la interpretación de Opus 4.8 con los otros dos mapas del mismo relato.",
+      "tema": "visual",
+      "formato": "Mapa",
+      "alta": "2026-06-13",
+      "revision": "2026-06-13",
+      "claves": "ia literatura ciencia ficción personajes comparación heinlein"
+    },
+    {
+      "id": "p18",
+      "archivo": "Escapada-Navacerrada-Cercedilla.html",
+      "titulo": "De Navacerrada a Cercedilla",
+      "descripcion": "Sigue la ruta por Siete Picos y consulta las paradas de esta escapada por la sierra.",
+      "tema": "viajes",
+      "formato": "Mapa",
+      "alta": "2026-06-04",
+      "revision": "2026-06-04",
+      "claves": "senderismo madrid montaña viaje",
+      "ancho": 1520
+    },
+    {
+      "id": "p34",
+      "archivo": "offshore-explainer.html",
+      "titulo": "Energía eólica marina",
+      "descripcion": "Descubre cómo se construye un parque offshore y cómo llega la energía a la red.",
+      "tema": "ciencia",
+      "formato": "Guía",
+      "alta": "2026-06-04",
+      "revision": "2026-06-04",
+      "claves": "ingeniería aerogenerador electricidad"
+    },
+    {
+      "id": "p38",
+      "archivo": "Ruta-NASA-Robledo-Valdemorillo.html",
+      "titulo": "Ruta en moto por Robledo y Valdemorillo",
+      "descripcion": "Recorre el trazado de Beeline con parada en la estación de la NASA.",
+      "tema": "viajes",
+      "formato": "Mapa",
+      "alta": "2026-05-23",
+      "revision": "2026-05-23",
+      "claves": "motos motor madrid excursión carretera",
+      "ancho": 1536
+    },
+    {
+      "id": "p17",
+      "archivo": "equipo-deteccion-frontera.html",
+      "titulo": "El equipo de detección de frontera",
+      "descripcion": "Cómo organizar un equipo que identifique qué puede hacer hoy la IA y qué está a punto de cambiar.",
+      "tema": "ia",
+      "formato": "Guía",
+      "alta": "2026-05-18",
+      "revision": "2026-05-18",
+      "claves": "inteligencia organizacional innovación empresa"
+    },
+    {
+      "id": "p01",
+      "archivo": "agent365-guia-completa.html",
+      "titulo": "Microsoft Agent 365",
+      "descripcion": "Aprende cómo se administran los agentes de IA en una organización.",
+      "tema": "ms",
+      "formato": "Guía",
+      "alta": "2026-05-03",
+      "revision": "2026-05-03",
+      "claves": "gobierno seguridad copilot empresa"
+    },
+    {
+      "id": "p16",
+      "archivo": "ejercicio_modulo1.html",
+      "titulo": "IA como palanca estratégica",
+      "descripcion": "Explora los ocho entregables del módulo 1 y las relaciones entre ellos.",
+      "tema": "ia",
+      "formato": "Herramienta",
+      "alta": "2026-04-29",
+      "revision": "2026-04-29",
+      "claves": "inteligencia organizacional formación ejercicio curso empresa"
+    },
+    {
+      "id": "p15",
+      "archivo": "diagnostico-inteligencia-organizacional.html",
+      "titulo": "Diagnóstico de inteligencia organizacional",
+      "descripcion": "Responde al cuestionario y descubre por dónde empezar en cada una de las cinco dimensiones.",
+      "tema": "ia",
+      "formato": "Herramienta",
+      "alta": "2026-04-09",
+      "revision": "2026-04-09",
+      "claves": "empresa evaluación ia"
+    },
+    {
+      "id": "p31",
+      "archivo": "metricas-inteligencia-organizacional.html",
+      "titulo": "Métricas de inteligencia organizacional",
+      "descripcion": "Elige qué medir para saber si una organización mejora su forma de pensar, decidir y actuar.",
+      "tema": "ia",
+      "formato": "Guía",
+      "alta": "2026-04-09",
+      "revision": "2026-04-09",
+      "claves": "empresa indicadores ia"
+    },
+    {
+      "id": "p22",
+      "archivo": "framework_mapeo_ia_produccion.html",
+      "titulo": "Mapa de IA en la cadena de producción",
+      "descripcion": "Identifica qué forma de inteligencia artificial encaja en cada fase del trabajo.",
+      "tema": "ia",
+      "formato": "Herramienta",
+      "alta": "2026-04-05",
+      "revision": "2026-04-05",
+      "claves": "empresa automatización procesos framework"
+    },
+    {
+      "id": "p39",
+      "archivo": "saas-vs-agentic.html",
+      "titulo": "Del SaaS a la era agéntica",
+      "descripcion": "Compara, capa a capa, cómo cambia una aplicación cuando intervienen agentes de IA.",
+      "tema": "ia",
+      "formato": "Guía",
+      "alta": "2026-04-02",
+      "revision": "2026-04-03",
+      "claves": "arquitectura desarrollo comparativa software",
+      "ancho": 1216,
+      "espera": 1250
+    },
+    {
+      "id": "p41",
+      "archivo": "time_dilation_scifi.html",
+      "titulo": "Dilatación temporal",
+      "descripcion": "Compara el paso del tiempo en dos relojes al acercarte a la velocidad de la luz.",
+      "tema": "ciencia",
+      "formato": "Simulador",
+      "alta": "2026-03-31",
+      "revision": "2026-03-31",
+      "claves": "física relatividad espacio ciencia ficción"
+    },
+    {
+      "id": "p35",
+      "archivo": "outlook-tetris.html",
+      "titulo": "Outlook Calendar Tetris",
+      "descripcion": "Intenta encajar las reuniones que caen sobre el calendario antes de llenar la jornada.",
+      "tema": "juegos",
+      "formato": "Juego",
+      "alta": "2026-03-25",
+      "revision": "2026-03-25",
+      "claves": "microsoft agenda oficina",
+      "pulsar": "button.pri",
+      "espera": 5500
+    },
+    {
+      "id": "p04",
+      "archivo": "BigBang.html",
+      "titulo": "Simulación del Big Bang",
+      "descripcion": "Mueve la cámara y cambia la velocidad de expansión de las partículas.",
+      "tema": "ciencia",
+      "formato": "3D",
+      "alta": "2025-03-04",
+      "revision": "2025-03-04",
+      "claves": "universo espacio astronomía simulador three.js",
+      "espera": 2250
+    },
+    {
+      "id": "p03",
+      "archivo": "BigBang-2.html",
+      "titulo": "Simulación del Big Bang · Segunda versión",
+      "descripcion": "Sigue la expansión de las partículas con una línea de tiempo y una introducción narrada.",
+      "tema": "ciencia",
+      "formato": "Simulador",
+      "alta": "2025-03-04",
+      "revision": "2025-03-04",
+      "claves": "universo espacio astronomía",
+      "espera": 5100
+    },
+    {
+      "id": "p10",
+      "archivo": "crm-consulta.html",
+      "titulo": "CRM · Consulta de clientes",
+      "descripcion": "Busca y filtra registros en una base de clientes de ejemplo.",
+      "tema": "trabajo",
+      "formato": "Herramienta",
+      "alta": "2025-03-03",
+      "revision": "2025-03-03",
+      "claves": "datos empresa ventas"
+    },
+    {
+      "id": "p05",
+      "archivo": "BombJack_clone.html",
+      "titulo": "Bomb Jack",
+      "descripcion": "Una versión de plataformas para jugar en el navegador, con dificultad ajustable.",
+      "tema": "juegos",
+      "formato": "Juego",
+      "alta": "2025-02-22",
+      "revision": "2025-02-22",
+      "claves": "arcade retro videojuego",
+      "espera": 400
+    },
+    {
+      "id": "p06",
+      "archivo": "CityBuilder.html",
+      "titulo": "3D City Builder",
+      "descripcion": "Levanta edificios sobre una cuadrícula y recorre la ciudad desde distintos ángulos.",
+      "tema": "juegos",
+      "formato": "3D",
+      "alta": "2025-02-22",
+      "revision": "2025-02-22",
+      "claves": "juego three.js móvil",
+      "ancho": 960,
+      "clics": [
+        [
+          255,
+          293
+        ],
+        [
+          285,
+          309
+        ],
+        [
+          307,
+          255
+        ],
+        [
+          353,
+          243
+        ],
+        [
+          394,
+          258
+        ],
+        [
+          392,
+          308
+        ],
+        [
+          454,
+          245
+        ],
+        [
+          505,
+          270
+        ],
+        [
+          537,
+          248
+        ],
+        [
+          636,
+          303
+        ],
+        [
+          563,
+          313
+        ],
+        [
+          490,
+          330
+        ],
+        [
+          520,
+          360
+        ],
+        [
+          443,
+          370
+        ],
+        [
+          600,
+          353
+        ],
+        [
+          359,
+          352
+        ],
+        [
+          468,
+          290
+        ],
+        [
+          377,
+          280
+        ],
+        [
+          543,
+          400
+        ],
+        [
+          448,
+          415
+        ],
+        [
+          327,
+          423
+        ],
+        [
+          593,
+          420
+        ],
+        [
+          645,
+          365
+        ],
+        [
+          695,
+          408
+        ],
+        [
+          420,
+          500
+        ],
+        [
+          280,
+          387
+        ],
+        [
+          200,
+          480
+        ],
+        [
+          751,
+          484
+        ]
+      ]
+    }
+  ]
+}
