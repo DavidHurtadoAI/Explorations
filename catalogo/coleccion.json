@@ -29,6 +29,17 @@
   ],
   "obras": [
     {
+      "id": "p48",
+      "archivo": "ia-agentica-2026.html",
+      "titulo": "IA agéntica en 2026",
+      "descripcion": "Hice este vídeo a partir de una nota de voz que grabé mientras iba en moto, con el intercomunicador del casco (el pinganillo). Por eso se oye mal.",
+      "tema": "ia",
+      "formato": "Animación",
+      "alta": "2026-12-18",
+      "revision": "2026-12-18",
+      "claves": "vídeo animado audio a vídeo intercom razonamiento planificación ejecución en bucle revisión agentes delegación de procesos"
+    },
+    {
       "id": "p46",
       "archivo": "Triumph-Trident-660-Triple-Tribute.html",
       "titulo": "Triumph Trident 660 Triple Tribute",
