@@ -4,7 +4,7 @@ Explorations on AI, nothing too techie.
 
 Colección de páginas HTML autocontenidas —guías, simuladores, mapas visuales y experimentos— publicadas con GitHub Pages. Cada archivo funciona por sí solo: se abre en el navegador o se embebe donde haga falta.
 
-**Índice:** 43 páginas · <a href="https://davidhurtadoai.github.io/Explorations/" target="_blank" rel="noopener noreferrer">ver el sitio</a>
+**Índice:** 45 páginas · <a href="https://davidhurtadoai.github.io/Explorations/" target="_blank" rel="noopener noreferrer">ver el sitio</a>
 
 ## Cómo usarlas
 
@@ -90,6 +90,8 @@ Cosas complicadas explicadas moviendo cosas por la pantalla.
 | <a href="https://davidhurtadoai.github.io/Explorations/guia-montaje-s200.html" target="_blank" rel="noopener noreferrer">Guía de montaje SINAMICS S200</a> | Guía interactiva del bastidor Sonepar, con identificación de componentes, fases de instalación, mapa de conexiones y documentación Siemens |
 | <a href="https://davidhurtadoai.github.io/Explorations/offshore-explainer.html" target="_blank" rel="noopener noreferrer">Energía offshore</a> | Cómo funciona la eólica marina, de la turbina a la red |
 | <a href="https://davidhurtadoai.github.io/Explorations/Motos-guia-acelerador.html" target="_blank" rel="noopener noreferrer">Qué pasa cuando das gas</a> | El recorrido del acelerador de una moto, del puño a la rueda |
+| <a href="https://davidhurtadoai.github.io/Explorations/Triumph-Trident-660-Triple-Tribute.html" target="_blank" rel="noopener noreferrer">Triumph Trident 660 Triple Tribute · Guía 3D</a> | Despiece interactivo con fichas de los componentes y una animación del motor de tres cilindros |
+| <a href="https://davidhurtadoai.github.io/Explorations/Husqvarna-Svartpilen-401.html" target="_blank" rel="noopener noreferrer">Husqvarna Svartpilen 401 · Guía 3D</a> | Despiece de 80 componentes y animación del motor monocilíndrico para recorrer los cuatro tiempos grado a grado |
 | <a href="https://davidhurtadoai.github.io/Explorations/BigBang.html" target="_blank" rel="noopener noreferrer">Simulación del Big Bang</a> | Expansión de partículas con velocidad y densidad ajustables |
 | <a href="https://davidhurtadoai.github.io/Explorations/BigBang-2.html" target="_blank" rel="noopener noreferrer">Simulación del Big Bang · v2</a> | Segunda versión, con línea de tiempo y arranque narrado |
 | <a href="https://davidhurtadoai.github.io/Explorations/time_dilation_scifi.html" target="_blank" rel="noopener noreferrer">Dilatación temporal</a> | El tiempo a velocidades relativistas, en clave ciencia ficción |
