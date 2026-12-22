@@ -6,7 +6,7 @@
 
 **[Entrar en el museo 3D ↗](https://davidhurtadoai.github.io/Explorations/)**　 · 　[Buscar en el catálogo](https://davidhurtadoai.github.io/Explorations/#vista=catalogo)　 · 　[Explorar por temática](https://davidhurtadoai.github.io/Explorations/#por=tema)　 · 　[Por formato](https://davidhurtadoai.github.io/Explorations/#por=formato)
 
-**48 obras** de David Hurtado · 8 temáticas · 8 formatos. Las miniaturas abren las páginas interactivas.
+**50 obras** de David Hurtado · 8 temáticas · 8 formatos. Las miniaturas abren las páginas interactivas.
 
 [Motor](#motor) · [Inteligencia artificial](#inteligencia-artificial) · [Microsoft](#microsoft) · [Ciencia y técnica](#ciencia-y-t%C3%A9cnica) · [Diseño y narrativa](#dise%C3%B1o-y-narrativa) · [Trabajo y datos](#trabajo-y-datos) · [Viajes y rutas](#viajes-y-rutas) · [Juegos](#juegos)
 
@@ -15,16 +15,16 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://davidhurtadoai.github.io/Explorations/Tolva-simulacion-Opus-5.6.html"><img src="./catalogo/p50.webp" width="320" alt="Tolva · Opus 5.6"><br><strong>Tolva · Opus 5.6</strong></a><br>
+<sub>22 dic 2026 · Simulador</sub><br>Socava la arena con la pala, cambia el material y la cohesión, y mira cómo se desmorona con el agua. Necesita un navegador con WebGPU.
+</td>
+<td width="33%" valign="top">
+<a href="https://davidhurtadoai.github.io/Explorations/Aluvion-arena-y-agua-GPT-6.3-Astra.html"><img src="./catalogo/p49.webp" width="320" alt="Aluvión · GPT-6.3 Astra"><br><strong>Aluvión · GPT-6.3 Astra</strong></a><br>
+<sub>22 dic 2026 · Simulador</sub><br>Mueve arena, vierte agua y observa cómo la corriente se abre paso en un río o en una tolva.
+</td>
+<td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/ia-agentica-2026.html"><img src="./catalogo/p48.webp" width="320" alt="IA agéntica en 2026"><br><strong>IA agéntica en 2026</strong></a><br>
 <sub>18 dic 2026 · Animación</sub><br>Hice este vídeo a partir de una nota de voz que grabé mientras iba en moto, con el intercomunicador del casco (el pinganillo). Por eso se oye mal.
-</td>
-<td width="33%" valign="top">
-<a href="https://davidhurtadoai.github.io/Explorations/Triumph-Trident-660-Triple-Tribute.html"><img src="./catalogo/p46.webp" width="320" alt="Triumph Trident 660 Triple Tribute"><br><strong>Triumph Trident 660 Triple Tribute</strong></a><br>
-<sub>18 dic 2026 · 3D</sub><br>Separa las piezas de la moto y observa por dentro cómo se mueven los tres pistones.
-</td>
-<td width="33%" valign="top">
-<a href="https://davidhurtadoai.github.io/Explorations/Husqvarna-Svartpilen-401.html"><img src="./catalogo/p27.webp" width="320" alt="Husqvarna Svartpilen 401"><br><strong>Husqvarna Svartpilen 401</strong></a><br>
-<sub>18 dic 2026 · 3D</sub><br>Explora 80 componentes y recorre el ciclo de cuatro tiempos grado a grado.
 </td>
 </tr>
 </table>
@@ -42,12 +42,12 @@ Elige una temática para saltar a su sección. Cada cifra abre el catálogo con 
 | [Motor](#motor) | [3](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=motor&formato=3D) | · | · | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=motor&formato=Simulador) | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=motor&formato=Panel) | · | · | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=motor&formato=Herramienta) | **[8](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=motor)** |
 | [Inteligencia artificial](#inteligencia-artificial) | · | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ia&formato=Gu%C3%ADa) | · | · | · | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ia&formato=Animaci%C3%B3n) | · | [3](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ia&formato=Herramienta) | **[10](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ia)** |
 | [Microsoft](#microsoft) | · | [3](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ms&formato=Gu%C3%ADa) | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ms&formato=Mapa) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ms&formato=Simulador) | · | · | · | · | **[6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ms)** |
-| [Ciencia y técnica](#ciencia-y-t%C3%A9cnica) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ciencia&formato=3D) | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ciencia&formato=Gu%C3%ADa) | · | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ciencia&formato=Simulador) | · | · | · | · | **[5](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ciencia)** |
+| [Ciencia y técnica](#ciencia-y-t%C3%A9cnica) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ciencia&formato=3D) | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ciencia&formato=Gu%C3%ADa) | · | [4](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ciencia&formato=Simulador) | · | · | · | · | **[7](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=ciencia)** |
 | [Diseño y narrativa](#dise%C3%B1o-y-narrativa) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=visual&formato=3D) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=visual&formato=Gu%C3%ADa) | [3](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=visual&formato=Mapa) | · | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=visual&formato=Panel) | [3](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=visual&formato=Animaci%C3%B3n) | · | · | **[9](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=visual)** |
 | [Trabajo y datos](#trabajo-y-datos) | · | · | · | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=trabajo&formato=Simulador) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=trabajo&formato=Panel) | · | · | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=trabajo&formato=Herramienta) | **[4](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=trabajo)** |
 | [Viajes y rutas](#viajes-y-rutas) | · | · | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=viajes&formato=Mapa) | · | · | · | · | · | **[2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=viajes)** |
 | [Juegos](#juegos) | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=juegos&formato=3D) | · | [1](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=juegos&formato=Mapa) | · | · | · | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=juegos&formato=Juego) | · | **[4](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&tema=juegos)** |
-| **Total** | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=3D) | [12](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Gu%C3%ADa) | [8](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Mapa) | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Simulador) | [4](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Panel) | [4](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Animaci%C3%B3n) | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Juego) | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Herramienta) | **48** |
+| **Total** | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=3D) | [12](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Gu%C3%ADa) | [8](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Mapa) | [8](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Simulador) | [4](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Panel) | [4](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Animaci%C3%B3n) | [2](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Juego) | [6](https://davidhurtadoai.github.io/Explorations/#vista=catalogo&formato=Herramienta) | **50** |
 
 ## Selección
 
@@ -229,9 +229,19 @@ Elige una temática para saltar a su sección. Cada cifra abre el catálogo con 
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://davidhurtadoai.github.io/Explorations/Tolva-simulacion-Opus-5.6.html"><img src="./catalogo/p50.webp" width="320" alt="Tolva · Opus 5.6"><br><strong>Tolva · Opus 5.6</strong></a><br>
+<sub>22 dic 2026 · Simulador</sub><br>Socava la arena con la pala, cambia el material y la cohesión, y mira cómo se desmorona con el agua. Necesita un navegador con WebGPU.
+</td>
+<td width="33%" valign="top">
+<a href="https://davidhurtadoai.github.io/Explorations/Aluvion-arena-y-agua-GPT-6.3-Astra.html"><img src="./catalogo/p49.webp" width="320" alt="Aluvión · GPT-6.3 Astra"><br><strong>Aluvión · GPT-6.3 Astra</strong></a><br>
+<sub>22 dic 2026 · Simulador</sub><br>Mueve arena, vierte agua y observa cómo la corriente se abre paso en un río o en una tolva.
+</td>
+<td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/guia-montaje-s200.html"><img src="./catalogo/p25.webp" width="320" alt="Montaje del SINAMICS S200"><br><strong>Montaje del SINAMICS S200</strong></a><br>
 <sub>7 oct 2026 · Guía</sub><br>Identifica los componentes del bastidor, las fases del montaje y las conexiones.
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/offshore-explainer.html"><img src="./catalogo/p34.webp" width="320" alt="Energía eólica marina"><br><strong>Energía eólica marina</strong></a><br>
 <sub>4 jun 2026 · Guía</sub><br>Descubre cómo se construye un parque offshore y cómo llega la energía a la red.
@@ -240,16 +250,17 @@ Elige una temática para saltar a su sección. Cada cifra abre el catálogo con 
 <a href="https://davidhurtadoai.github.io/Explorations/time_dilation_scifi.html"><img src="./catalogo/p41.webp" width="320" alt="Dilatación temporal"><br><strong>Dilatación temporal</strong></a><br>
 <sub>31 mar 2026 · Simulador</sub><br>Compara el paso del tiempo en dos relojes al acercarte a la velocidad de la luz.
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/BigBang.html"><img src="./catalogo/p04.webp" width="320" alt="Simulación del Big Bang"><br><strong>Simulación del Big Bang</strong></a><br>
 <sub>4 mar 2025 · 3D</sub><br>Mueve la cámara y cambia la velocidad de expansión de las partículas.
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/BigBang-2.html"><img src="./catalogo/p03.webp" width="320" alt="Simulación del Big Bang · Segunda versión"><br><strong>Simulación del Big Bang · Segunda versión</strong></a><br>
 <sub>4 mar 2025 · Simulador</sub><br>Sigue la expansión de las partículas con una línea de tiempo y una introducción narrada.
 </td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
