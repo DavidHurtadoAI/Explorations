@@ -29,6 +29,29 @@
   ],
   "obras": [
     {
+      "id": "p50",
+      "archivo": "Tolva-simulacion-Opus-5.6.html",
+      "titulo": "Tolva · Opus 5.6",
+      "descripcion": "Socava la arena con la pala, cambia el material y la cohesión, y mira cómo se desmorona con el agua. Necesita un navegador con WebGPU.",
+      "tema": "ciencia",
+      "formato": "Simulador",
+      "alta": "2026-12-22",
+      "revision": "2026-12-22",
+      "claves": "física arena agua cemento mineral granos partículas talud webgpu three.js claude"
+    },
+    {
+      "id": "p49",
+      "archivo": "Aluvion-arena-y-agua-GPT-6.3-Astra.html",
+      "titulo": "Aluvión · GPT-6.3 Astra",
+      "descripcion": "Mueve arena, vierte agua y observa cómo la corriente se abre paso en un río o en una tolva.",
+      "tema": "ciencia",
+      "formato": "Simulador",
+      "alta": "2026-12-22",
+      "revision": "2026-12-22",
+      "claves": "física arena agua río cauce tolva erosión granos partículas webgl three.js chatgpt",
+      "espera": 8000
+    },
+    {
       "id": "p48",
       "archivo": "ia-agentica-2026.html",
       "titulo": "IA agéntica en 2026",
