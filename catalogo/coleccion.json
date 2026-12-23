@@ -29,6 +29,18 @@
   ],
   "obras": [
     {
+      "id": "p51",
+      "archivo": "El-problema-de-los-tres-cuerpos.html",
+      "titulo": "El problema de los tres cuerpos",
+      "descripcion": "Lanza tres soles, gira las órbitas en 3D y comprueba por qué no hay una fórmula que diga dónde acabarán.",
+      "tema": "ciencia",
+      "formato": "Simulador",
+      "alta": "2026-12-23",
+      "revision": "2026-12-23",
+      "claves": "física gravedad caos órbitas newton poincaré lagrange trisolaris netflix sistema solar astronomía three.js claude",
+      "espera": 6000
+    },
+    {
       "id": "p50",
       "archivo": "Tolva-simulacion-Opus-5.6.html",
       "titulo": "Tolva · Opus 5.6",
