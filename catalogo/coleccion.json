@@ -38,14 +38,6 @@
       "alta": "2026-12-25",
       "revision": "2026-12-25",
       "claves": "epub libros lectura ereader tinta electrónica e-ink onyx crosspoint obsidian kindle claude",
-      "pulsar": "#p-indice",
-      "tecla": "f",
-      "clics": [
-        [
-          618,
-          266
-        ]
-      ],
       "espera": 3000
     },
     {
