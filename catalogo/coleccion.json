@@ -29,6 +29,26 @@
   ],
   "obras": [
     {
+      "id": "p52",
+      "archivo": "Visor-Boox-Picco.html",
+      "titulo": "Visor del Boox Picco",
+      "descripcion": "Abre tus EPUB y mira cómo se verían en este lector de tinta electrónica, con sus cuatro grises y sus saltos de página.",
+      "tema": "ciencia",
+      "formato": "Simulador",
+      "alta": "2026-12-25",
+      "revision": "2026-12-25",
+      "claves": "epub libros lectura ereader tinta electrónica e-ink onyx crosspoint obsidian kindle claude",
+      "pulsar": "#p-indice",
+      "tecla": "f",
+      "clics": [
+        [
+          618,
+          266
+        ]
+      ],
+      "espera": 3000
+    },
+    {
       "id": "p51",
       "archivo": "El-problema-de-los-tres-cuerpos.html",
       "titulo": "El problema de los tres cuerpos",
