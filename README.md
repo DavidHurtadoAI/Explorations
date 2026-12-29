@@ -16,7 +16,7 @@
 <tr>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/Visor-Boox-Picco.html"><img src="./catalogo/p52.webp" width="320" alt="Visor del Boox Picco"><br><strong>Visor del Boox Picco</strong></a><br>
-<sub>25 dic 2026 · Simulador</sub><br>Abre tus EPUB y mira cómo se verían en este lector de tinta electrónica, con sus cuatro grises y sus saltos de página.
+<sub>25 dic 2026 · Rev. 29 dic 2026 · Simulador</sub><br>Abre tus EPUB y mira cómo se verían en este lector de tinta electrónica, con sus cuatro grises y sus saltos de página.
 </td>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/El-problema-de-los-tres-cuerpos.html"><img src="./catalogo/p51.webp" width="320" alt="El problema de los tres cuerpos"><br><strong>El problema de los tres cuerpos</strong></a><br>
@@ -230,7 +230,7 @@ Elige una temática para saltar a su sección. Cada cifra abre el catálogo con 
 <tr>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/Visor-Boox-Picco.html"><img src="./catalogo/p52.webp" width="320" alt="Visor del Boox Picco"><br><strong>Visor del Boox Picco</strong></a><br>
-<sub>25 dic 2026 · Simulador</sub><br>Abre tus EPUB y mira cómo se verían en este lector de tinta electrónica, con sus cuatro grises y sus saltos de página.
+<sub>25 dic 2026 · Rev. 29 dic 2026 · Simulador</sub><br>Abre tus EPUB y mira cómo se verían en este lector de tinta electrónica, con sus cuatro grises y sus saltos de página.
 </td>
 <td width="33%" valign="top">
 <a href="https://davidhurtadoai.github.io/Explorations/El-problema-de-los-tres-cuerpos.html"><img src="./catalogo/p51.webp" width="320" alt="El problema de los tres cuerpos"><br><strong>El problema de los tres cuerpos</strong></a><br>
